@@ -1,0 +1,20 @@
+{
+  "_说明": {
+    "repository_url": "开发项目的 Git 仓库地址。实际地址请写入 config/review-config.local.json，也可以在审查请求中指定。",
+    "default_branch": "共享默认分支。可在 config/review-config.local.json 或审查请求中覆盖。",
+    "testcase_glob": "相对于本项目根目录的用例 CSV 文件匹配规则。",
+    "results_dir": "审查结果 CSV 的输出目录，相对于本项目根目录。",
+    "result_suffix": "追加到原 CSV 文件名末尾的后缀，用于生成审查结果文件名。",
+    "result_status_column": "追加到审查结果 CSV 中的实现状态列名，内容只填写状态，便于筛选。",
+    "result_explanation_column": "紧接实现状态列之后的说明列名，填写判断依据、代码路径和行号。",
+    "review_mode": "审查模式。static_only 表示只静态阅读代码，不运行代码或测试。"
+  },
+  "repository_url": "",
+  "default_branch": "main",
+  "testcase_glob": "testcase/*.csv",
+  "results_dir": "results",
+  "result_suffix": "-代码审查",
+  "result_status_column": "实现结果",
+  "result_explanation_column": "说明解释",
+  "review_mode": "static_only"
+}
