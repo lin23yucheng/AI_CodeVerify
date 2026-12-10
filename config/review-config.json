@@ -10,7 +10,7 @@
     "review_mode": "审查模式。static_only 表示只静态阅读代码，不运行代码或测试。"
   },
   "repository_url": "",
-  "default_branch": "main",
+  "default_branch": "",
   "testcase_glob": "testcase/*.csv",
   "results_dir": "results",
   "result_suffix": "-代码审查",
